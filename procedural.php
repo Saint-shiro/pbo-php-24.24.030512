@@ -1,9 +1,15 @@
 <?php
+
 $buku = [
-    ["judul" => "Buku A", "penulis" => "Penulis A", "tahun" => 2020],
-    ["judul" => "Buku B", "penulis" => "Penulis B", "tahun" => 2021],
-    ["judul" => "Buku C", "penulis" => "Penulis C", "tahun" => 2022],
+    ["judul" => "Laskar Pelangi", "penulis" => "Andrea Hirata", "tahun" => 2005],
+    ["judul" => "Bumi", "penulis" => "Tere Liye", "tahun" => 2014],
+    ["judul" => "Filosofi Teras", "penulis" => "Henry Manampiring", "tahun" => 2018],
 ];
-foreach ($buku as $b) {
-    echo $b["judul"] . " - " . $b["penulis"] . " (" . $b["tahun"] . ")\n";
+
+function tampilkanBuku($data) {
+    echo $data["judul"] . " - " . $data["penulis"] . " (" . $data["tahun"] . ")\n";
+}
+
+foreach ($buku as $item) {
+    tampilkanBuku($item);
 }
